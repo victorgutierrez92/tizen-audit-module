@@ -1,10 +1,11 @@
 {
   "name": "pluto-audit",
   "appName": "PlutoAudit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Device diagnostics module",
   "packageType": "mods",
   "tizenAppId": "X1pKpFCiUu.PlutoTV",
+  "websiteURL": "https://pluto.tv",
   "main": "dist/userScript.js",
   "evaluateScriptOnDocumentStart": true,
   "keys": [],
