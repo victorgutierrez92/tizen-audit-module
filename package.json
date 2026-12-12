@@ -1,0 +1,13 @@
+{
+  "name": "pluto-audit",
+  "appName": "PlutoAudit",
+  "version": "0.1.0",
+  "description": "Device diagnostics module",
+  "packageType": "mods",
+  "tizenAppId": "X1pKpFCiUu.PlutoTV",
+  "main": "dist/userScript.js",
+  "evaluateScriptOnDocumentStart": true,
+  "keys": [],
+  "author": "REAudit",
+  "license": "MIT"
+}
